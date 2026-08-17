@@ -1,0 +1,30 @@
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Local, machine-specific data (auto-generated on first run)
+activity_log.db
+*.db-journal
+*.db-wal
+*.db-shm
+config.json
+
+# Local desktop launcher -- bakes in an absolute path specific to wherever
+# you cloned this repo (see README for how to generate your own copy)
+ActivityLogger.desktop
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# PyInstaller packaging output
+build/
+dist/
+*.spec
+
+# Editor/OS cruft
+.vscode/
+.claude/
+.DS_Store
